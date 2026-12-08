@@ -32,15 +32,21 @@ Hasil model dihitung per kelas, lalu skor citra diambil dari nilai `max` (dan se
 
 ## Cara Menjalankan (Google Colab)
 
-1. Buka `adine_dinomaly_lite.ipynb` di Google Colab.
+1. Buka `dinomaly_lite.ipynb` di Google Colab.
 2. Pilih **Runtime > Change runtime type > T4 GPU**.
 3. Siapkan dataset (bagian berikut), lalu sesuaikan path di sel 2.
 4. Jalankan sel dari atas ke bawah. Pengaturan (`IMG`, `EPOCHS`, `DEC_DEPTH`) ada di sel training.
 
 ## Dataset
 
-Dataset **tidak disertakan**. Unduh MVTec AD dari situs resminya:
+Dataset **MVTec AD** dapat diunduh dari situs resminya:
 https://www.mvtec.com/company/research/datasets/mvtec-ad/downloads
+
+Atau gunakan salinan 3 kelas yang dipakai pada demo ini (Google Drive):
+https://drive.google.com/drive/folders/1TXadE6kmS3upG_6PwhCqhyFjnZ6yEtQy?usp=drive_link
+
+Untuk memakai salinan Drive di Colab, buat salinan folder ke My Drive masing-masing
+(klik kanan > Make a copy), lalu sesuaikan path di sel 2 notebook.
 
 Demo memakai 3 kelas: `bottle`, `cable`, `screw`. Susun folder seperti ini:
 
